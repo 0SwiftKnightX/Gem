@@ -14,9 +14,9 @@
   <Decay>
     <Active>false</Active>
     <SinkingAnim>false</SinkingAnim>
-    <DelayTime>30.0</DelayTime>
-    <SinkRate>0.01</SinkRate>
-    <SinkAccel>0.0</SinkAccel>
+    <DelayTime>5.0</DelayTime>
+    <SinkRate>0.008</SinkRate>
+    <SinkAccel>0.0001</SinkAccel>
   </Decay>
   <Footprint>
     <Circle radius="1.5"/>

@@ -55,9 +55,11 @@ public:
 
 	bool m_Active;
 	bool m_ShipSink;
+	bool m_Corpse;
 	float m_DelayTime;
 	float m_SinkRate;
 	float m_SinkAccel;
+	int m_SinkTries;
 
 	entity_pos_t m_InitialXRotation;
 	entity_pos_t m_InitialZRotation;
@@ -99,7 +101,8 @@ public:
 
 		m_CurrentTime = 0.f;
 		m_TotalSinkDepth = -1.f;
-
+		m_TotalSinkDepth = 1.f;
+		m_Corpse = m_SinkRate <= 0.01;
 		// Detect unsafe misconfiguration
 		if (m_Active && !ENTITY_IS_LOCAL(GetEntityId()))
 		{
@@ -189,6 +192,13 @@ public:
 
 			if (m_CurrentTime >= m_DelayTime)
 			{
+				if (m_Corpse)
+				{
+					if (rand() % 125 != 0)
+					{
+						break;
+					}
+				}
 				float t = m_CurrentTime - m_DelayTime;
 				float depth = (m_SinkRate * t) + (m_SinkAccel * t * t);
 
