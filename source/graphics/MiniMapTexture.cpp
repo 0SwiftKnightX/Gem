@@ -1,4 +1,4 @@
-/* Copyright (C) 2024 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * This file is part of 0 A.D.
  *
  * 0 A.D. is free software: you can redistribute it and/or modify
@@ -510,8 +510,12 @@ void CMiniMapTexture::RenderFinalTexture(
 	// We might scale entities properly in the vertex shader but it requires
 	// additional space in the vertex buffer. So we assume that we don't need
 	// to change an entity size so often.
+	float entityRadiusScale = 1.0f;
+	CFG_GET_VAL("gui.session.minimap.entityradiusscale", entityRadiusScale);
+	// Compensate circular maps for being rendered closer than square maps.
+	entityRadiusScale /= std::sqrt(2.0f);
 	// Radius with instancing is lower because an entity has a more round shape.
-	const float entityRadius = static_cast<float>(m_MapSize) / 128.0f * (m_UseInstancing ? 5.0 : 6.0f);
+	const float entityRadius = static_cast<float>(m_MapSize) / 128.0f * (m_UseInstancing ? 5.0 : 6.0f) * entityRadiusScale;
 
 	UpdateAndUploadEntities(deviceCommandContext, entityRadius, currentTime);
 

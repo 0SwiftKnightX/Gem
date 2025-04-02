@@ -730,6 +730,30 @@
 				"config": "gui.session.minimap.icons.enabled"
 			},
 			{
+				"type": "slider",
+				"label": "Minimap icons opacity",
+				"tooltip": "How transparent minimap icons are rendered.",
+				"config": "gui.session.minimap.icons.opacity",
+				"min": 0.1,
+				"max": 1.0
+			},
+			{
+				"type": "slider",
+				"label": "Minimap icons size",
+				"tooltip": "How big minimap icons are rendered.",
+				"config": "gui.session.minimap.icons.sizescale",
+				"min": 0.1,
+				"max": 2.0
+			},
+			{
+				"type": "slider",
+				"label": "Minimap entities size",
+				"tooltip": "How big minimap entities are rendered.",
+				"config": "gui.session.minimap.entityradiusscale",
+				"min": 0.1,
+				"max": 2.0
+			},
+			{
 				"type": "boolean",
 				"label": "Rank icon above status bar",
 				"tooltip": "Show rank icons above status bars.",
