@@ -1,6 +1,6 @@
 var g_LoadingPage;
 
-function init(data)
+async function init(data)
 {
 	g_LoadingPage = {
 		"initData": data,
@@ -11,14 +11,14 @@ function init(data)
 	};
 
 	Engine.SetCursor("cursor-wait");
-}
 
-/**
- * This is a reserved function name that is executed by the engine when it is ready
- * to start the game (i.e. loading progress has reached 100%).
- */
-function reallyStartGame()
-{
-	Engine.SwitchGuiPage("page_session.xml", g_LoadingPage.initData);
+	// reallyStartGame is a reserved name that is executed by the engine when it is ready to start the
+	// game (i.e. loading progress has reached 100%).
+	await new Promise(resolve => {globalThis.reallyStartGame = resolve; });
+
 	Engine.ResetCursor();
+	return { [Engine.openRequest]: {
+		"page": "page_session.xml",
+		"argument": data
+	} };
 }
