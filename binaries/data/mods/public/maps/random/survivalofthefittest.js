@@ -43,7 +43,7 @@ export function* generateMap(mapSettings)
 		tForestFloor1
 	];
 
-	const oTreasureSeeker = "nonbuilder|undeletable|skirmish/units/default_support_female_citizen";
+	const oTreasureSeeker = "nonbuilder|undeletable|skirmish/units/default_support_civilian";
 
 	const triggerPointAttacker = "trigger/trigger_point_A";
 	const triggerPointTreasures = [
