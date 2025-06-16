@@ -126,6 +126,7 @@ public:
 			// is stored the same as a unsigned char*, so we can just copy it.
 			memcpy(buf, preview.imageData.GetBuffer(), preview.imageData.GetSize());
 			wxImage img(qry.preview->imageWidth, qry.preview->imageHeight, buf);
+			free(buf);
 
 			wxStaticBitmap* bitmap = new wxStaticBitmap(this, wxID_ANY, wxBitmap(img), wxDefaultPosition, wxSize(qry.preview->imageWidth, qry.preview->imageHeight), wxBORDER_SIMPLE);
 			m_Sizer->Add(bitmap, wxSizerFlags(1).Align(wxALIGN_CENTER));

@@ -31,6 +31,8 @@
 
 #include "lib/secure_crt.h"
 
+#include "lib/code_generation.h"
+
 #if OS_ANDROID
 # include <boost/algorithm/string/replace.hpp>
 #endif

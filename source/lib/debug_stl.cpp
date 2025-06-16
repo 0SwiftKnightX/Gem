@@ -26,6 +26,7 @@
 
 #include "lib/debug_stl.h"
 
+#include "lib/code_annotation.h"
 #include "lib/regex.h"
 
 #include <cassert>
