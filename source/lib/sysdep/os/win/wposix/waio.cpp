@@ -1,4 +1,4 @@
-/* Copyright (C) 2024 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -29,7 +29,6 @@
 // file is opened with FILE_FLAG_OVERLAPPED. (it looks like they are
 // using threaded blocking IO)
 
-#include "precompiled.h"
 #include "lib/sysdep/os/win/wposix/waio.h"
 
 #include "lib/bits.h"	// round_up

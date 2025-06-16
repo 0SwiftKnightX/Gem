@@ -516,17 +516,21 @@ function project_add_contents(source_root, rel_source_dirs, rel_include_dirs, ex
 	--   correctly open these files from the IDE.
 	-- * precompiled.cpp (needed to "Create" the PCH) also goes in
 	--   the abovementioned dir.
+	if not extra_params["no_pch_inject"] then
+		forceincludes { "precompiled.h" }
+	end
 	if (not _OPTIONS["without-pch"] and not extra_params["no_pch"]) then
 		filter "action:vs*"
 			pchheader("precompiled.h")
+			pchsource(pch_dir .. "precompiled.cpp")
+			files { pch_dir .. "precompiled.cpp" }
 		filter "action:xcode*"
-			pchheader("../"..pch_dir.."precompiled.h")
+			pchheader("../" .. pch_dir .. "precompiled.h")
 		filter { "action:not vs*", "action:not xcode*" }
-			pchheader(pch_dir.."precompiled.h")
+			pchheader(pch_dir .. "precompiled.h")
 		filter {}
-		pchsource(pch_dir.."precompiled.cpp")
 		defines { "CONFIG_ENABLE_PCH=1" }
-		files { pch_dir.."precompiled.h", pch_dir.."precompiled.cpp" }
+		files { pch_dir .. "precompiled.h" }
 	else
 		defines { "CONFIG_ENABLE_PCH=0" }
 		flags { "NoPCH" }
@@ -687,7 +691,7 @@ function setup_all_libs ()
 		"fmt",
 		"spidermonkey",
 	}
-	setup_static_lib_project("rlinterface", source_dirs, extern_libs, { no_pch = 1 })
+	setup_static_lib_project("rlinterface", source_dirs, extern_libs, { no_pch = 1, pch_dir = source_root .. "lib/" })
 
 	source_dirs = {
 		"third_party/tinygettext/src",
@@ -958,7 +962,7 @@ function setup_all_libs ()
 	-- is not yet supported by the gmake action in premake. We should look into using gmake2.
 	extra_params = {}
 	if os.istarget("macosx") then
-		extra_params = { no_pch = 1 }
+		extra_params = { no_pch = 1, pch_dir = source_root .. "lib/" }
 	end
 
 	-- runtime-library-specific
@@ -971,11 +975,11 @@ function setup_all_libs ()
 	setup_static_lib_project("lowlevel", source_dirs, extern_libs, extra_params)
 
 
-	extern_libs = { "glad" }
+	extern_libs = {	"glad" }
 	if not os.istarget("windows") and not _OPTIONS["android"] and not os.istarget("macosx") then
 		table.insert(extern_libs, "x11")
 	end
-	setup_static_lib_project("gladwrapper", {}, extern_libs, { no_pch = 1 })
+	setup_static_lib_project("gladwrapper", {}, extern_libs, { no_pch = 1, no_pch_inject = 1, pch_dir = source_root .. "lib/" })
 	-- select files to build for the current platform
 	glad_path = third_party_source_dir.."glad/"
 	files { glad_path.."src/vulkan.cpp" }
@@ -1002,7 +1006,7 @@ function setup_all_libs ()
 	}
 	extern_libs = {
 	}
-	setup_static_lib_project("mongoose", source_dirs, extern_libs, { no_pch = 1 })
+	setup_static_lib_project("mongoose", source_dirs, extern_libs, { no_pch = 1, no_pch_inject = 1, pch_dir = source_root .. "lib/" })
 
 
 	-- CxxTest mock function support
@@ -1014,10 +1018,10 @@ function setup_all_libs ()
 	-- 'real' implementations, to be linked against the main executable
 	-- (files are added manually and not with setup_static_lib_project
 	-- because not all files in the directory are included)
-	setup_static_lib_project("mocks_real", {}, extern_libs, { no_default_link = 1, no_pch = 1 })
+	setup_static_lib_project("mocks_real", {}, extern_libs, { no_default_link = 1, no_pch = 1,  pch_dir = source_root .. "lib/" })
 	files { "mocks/*.h", source_root.."mocks/*_real.cpp" }
 	-- 'test' implementations, to be linked against the test executable
-	setup_static_lib_project("mocks_test", {}, extern_libs, { no_default_link = 1, no_pch = 1 })
+	setup_static_lib_project("mocks_test", {}, extern_libs, { no_default_link = 1, no_pch = 1, pch_dir = source_root .. "lib/" })
 	files { source_root.."mocks/*.h", source_root.."mocks/*_test.cpp" }
 end
 
@@ -1086,7 +1090,8 @@ function setup_main_exe ()
 
 	local extra_params = {
 		extra_files = { "main.cpp" },
-		no_pch = 1
+		no_pch = 1,
+		pch_dir = source_root .. "lib/"
 	}
 	project_add_contents(source_root, {}, {}, extra_params)
 	project_add_extern_libs(used_extern_libs, target_type)
@@ -1241,8 +1246,10 @@ function setup_atlas_projects()
 		"iconv",
 		"libxml2"
 	},{	-- extra_params
+		pch_dir = rootdir .. "/source/lib",
 		no_pch = 1
 	})
+	includedirs( rootdir .. "/source" )
 
 	atlas_src = {
 		"ActorEditor",

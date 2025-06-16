@@ -1,4 +1,4 @@
-/* Copyright (C) 2021 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * This file is part of 0 A.D.
  *
  * 0 A.D. is free software: you can redistribute it and/or modify
@@ -20,8 +20,6 @@ Usually associated with the camera, there are 6 planes which define the
 view pyramid. But we allow more planes per frustum which may be used for
 portal rendering, where a portal may have 3 or more edges.
 */
-
-#include "precompiled.h"
 
 #include "Frustum.h"
 

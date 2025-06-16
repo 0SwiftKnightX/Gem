@@ -26,11 +26,6 @@ that of Atlas depending on commandline parameters.
 
 */
 
-// not for any PCH effort, but instead for the (common) definitions
-// included there.
-#define MINIMAL_PCH 2
-#include "lib/precompiled.h"
-
 #include "lib/debug.h"
 #include "lib/status.h"
 #include "lib/secure_crt.h"

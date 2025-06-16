@@ -1,4 +1,4 @@
-/* Copyright (C) 2024 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -24,7 +24,6 @@
  * CPU-specific routines common to 32 and 64-bit x86
  */
 
-#include "precompiled.h"
 #include "lib/sysdep/arch/x86_x64/x86_x64.h"
 
 #include <cstring>

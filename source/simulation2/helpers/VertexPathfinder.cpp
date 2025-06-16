@@ -1,4 +1,4 @@
-/* Copyright (C) 2023 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * This file is part of 0 A.D.
  *
  * 0 A.D. is free software: you can redistribute it and/or modify
@@ -29,8 +29,6 @@
  * This scales very poorly in the number of obstructions, so it should be used
  * with a limited range and not exceedingly frequently.
  */
-
-#include "precompiled.h"
 
 #include "VertexPathfinder.h"
 

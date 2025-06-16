@@ -1,4 +1,4 @@
-/* Copyright (C) 2019 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -23,8 +23,6 @@
 /*
  * Windows BMP codec
  */
-
-#include "precompiled.h"
 
 #include "lib/byte_order.h"
 #include "tex_codec.h"

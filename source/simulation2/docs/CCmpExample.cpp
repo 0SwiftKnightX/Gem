@@ -1,8 +1,6 @@
-/* Copyright (C) 2017 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * ...the usual copyright header...
  */
-
-#include "precompiled.h"
 
 #include "simulation2/system/Component.h"
 #include "ICmpExample.h"

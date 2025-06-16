@@ -1,4 +1,4 @@
-/* Copyright (C) 2023 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * This file is part of 0 A.D.
  *
  * 0 A.D. is free software: you can redistribute it and/or modify
@@ -17,8 +17,6 @@
 
 // FIFO queue of load 'functors' with time limit; enables displaying
 // load progress without resorting to threads (complicated).
-
-#include "precompiled.h"
 
 #include <deque>
 #include <numeric>

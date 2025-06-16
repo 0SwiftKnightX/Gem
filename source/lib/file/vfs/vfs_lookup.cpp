@@ -1,4 +1,4 @@
-/* Copyright (C) 2021 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -24,7 +24,6 @@
  * look up directories/files by traversing path components.
  */
 
-#include "precompiled.h"
 #include "lib/file/vfs/vfs_lookup.h"
 
 #include "lib/external_libraries/suppress_boost_warnings.h"

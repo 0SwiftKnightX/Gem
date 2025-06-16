@@ -1,4 +1,4 @@
-/* Copyright (C) 2021 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -22,8 +22,6 @@
 
 // note: the BFD stuff *could* be used on other platforms, if we saw the
 // need for it.
-
-#include "precompiled.h"
 
 #include "lib/sysdep/sysdep.h"
 #include "lib/debug.h"

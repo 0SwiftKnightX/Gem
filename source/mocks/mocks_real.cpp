@@ -1,4 +1,4 @@
-/* Copyright (C) 2012 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * This file is part of 0 A.D.
  *
  * 0 A.D. is free software: you can redistribute it and/or modify
@@ -16,14 +16,6 @@
  */
 
 #define CXXTEST_MOCK_REAL_SOURCE_FILE
-
-// Pull in the common config headers from precompiled.h,
-// but disable the actual precompiling (since we've only got
-// one source file)
-#ifdef USING_PCH
-# undef USING_PCH
-#endif
-#include "lib/precompiled.h"
 
 #if OS_LINUX || OS_BSD
 #include "mocks/dlfcn.h"

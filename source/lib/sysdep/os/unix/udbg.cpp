@@ -1,4 +1,4 @@
-/* Copyright (C) 2019 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -26,8 +26,6 @@ This file contains debug helpers that are common for all unix systems. See
 linux/ldbg.cpp for the linux-specific stuff (Using BFD and backtrace() for
 symbol lookups and backtraces)
 */
-
-#include "precompiled.h"
 
 #include <cstdio>
 #include <sys/types.h>

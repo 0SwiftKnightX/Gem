@@ -1,4 +1,4 @@
-/* Copyright (C) 2024 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  * This file is part of 0 A.D.
  *
  * 0 A.D. is free software: you can redistribute it and/or modify
@@ -15,14 +15,10 @@
  * along with 0 A.D.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-// Got to be consistent with what the rest of the source files do before
-// including precompiled.h, so that the PCH works correctly
 #ifndef CXXTEST_RUNNING
 #define CXXTEST_RUNNING
 #endif
 #define _CXXTEST_HAVE_STD
-
-#include "precompiled.h"
 
 #include <fstream>
 

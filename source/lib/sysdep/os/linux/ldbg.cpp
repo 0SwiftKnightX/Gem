@@ -1,4 +1,4 @@
-/* Copyright (C) 2021 Wildfire Games.
+/* Copyright (C) 2025 Wildfire Games.
  *
  * Permission is hereby granted, free of charge, to any person obtaining
  * a copy of this software and associated documentation files (the
@@ -27,8 +27,6 @@
 // The debugging info reported by this code with BFD wasn't especially useful,
 // and it's easy enough to get people to run in gdb if we want a proper backtrace.
 // So we now go with the simple approach of not using BFD.
-
-#include "precompiled.h"
 
 #include "lib/sysdep/sysdep.h"
 #include "lib/debug.h"
