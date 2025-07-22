@@ -25,6 +25,7 @@
 #include "lib/build_version.h"
 
 const char* engine_version = PYROGENESIS_VERSION;
+const char* engine_version_full = PYROGENESIS_VERSION_FULL;
 const char* main_window_name = "0 A.D.";
 
 // convert contents of file <in_filename> from char to wchar_t and
@@ -57,7 +58,7 @@ static void AppendAsciiFile(FILE* out, const OsPath& pathname)
 void psBundleLogs(FILE* f)
 {
 	fwprintf(f, L"Build Version: %ls\n\n", build_version);
-	fwprintf(f, L"Engine Version: %hs\n\n", engine_version);
+	fwprintf(f, L"Engine Version: %hs\n\n", engine_version_full);
 
 	fwprintf(f, L"System info:\n\n");
 	OsPath path1 = psLogDir()/"system_info.txt";

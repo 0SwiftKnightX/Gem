@@ -73,8 +73,8 @@ CLogger::CLogger(std::ostream& mainLog, std::ostream& interestingLog, const bool
 	m_InterestingLog{interestingLog},
 	m_UseDebugPrintf{useDebugPrintf}
 {
-	m_MainLog << html_header0 << engine_version << ") Main log" << html_header1;
-	m_InterestingLog << html_header0 << engine_version << ") Main log (warnings and errors only)" << html_header1;
+	m_MainLog << html_header0 << engine_version_full << ") Main log" << html_header1;
+	m_InterestingLog << html_header0 << engine_version_full << ") Main log (warnings and errors only)" << html_header1;
 }
 
 CLogger::~CLogger()

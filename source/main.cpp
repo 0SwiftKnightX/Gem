@@ -542,7 +542,7 @@ static void RunGameOrAtlas(const PS::span<const char* const> argv)
 
 	if (args.Has("version"))
 	{
-		debug_printf("Pyrogenesis %s\n", engine_version);
+		debug_printf("Pyrogenesis %s\n", engine_version_full);
 		return;
 	}
 
