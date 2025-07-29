@@ -39,6 +39,8 @@ enum class EAlign;
 struct SGenerateTextImage;
 
 using SGenerateTextImages = std::array<std::vector<SGenerateTextImage>, 2>;
+// To avoid rounding errors.
+constexpr float SUBPIXEL_EPSILON{0.05f};
 
 /**
  * An CGUIText object is a parsed string, divided into

@@ -244,7 +244,7 @@ public:
 			// centered alone.
 			if (text.GetTextCalls()[0].m_Pos.Y + lineHeight <= text.GetTextCalls()[1].m_Pos.Y)
 			{
-				const float expectedX = (width - firstWordWidth) / 2.0f;
+				const float expectedX = (width - firstWordWidth - SUBPIXEL_EPSILON) / 2.0f;
 				TS_ASSERT_EQUALS(text.GetTextCalls()[0].m_Pos.X, expectedX);
 			}
 

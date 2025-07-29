@@ -237,6 +237,8 @@ function horizontallySpaceObjects(parentName, margin = 0)
 function resizeGUIObjectToCaption(object, align, margin = {})
 {
 	const textSize = object.getPreferredTextSize();
+	textSize.width = Math.ceil(textSize.width);
+	textSize.height = Math.ceil(textSize.height);
 
 	if (align.horizontal)
 	{

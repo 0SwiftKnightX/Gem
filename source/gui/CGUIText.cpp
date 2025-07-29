@@ -332,10 +332,10 @@ float CGUIText::GetLineOffset(
 		return widthRangeFrom;
 
 	case EAlign::CENTER:
-		return (widthRangeTo + widthRangeFrom - lineSize.Width) / 2;
+		return (widthRangeTo + widthRangeFrom - lineSize.Width - SUBPIXEL_EPSILON) / 2;
 
 	case EAlign::RIGHT:
-		return widthRangeTo - lineSize.Width;
+		return widthRangeTo - lineSize.Width - SUBPIXEL_EPSILON;
 
 	default:
 		debug_warn(L"Broken EAlign in CGUIText()");
