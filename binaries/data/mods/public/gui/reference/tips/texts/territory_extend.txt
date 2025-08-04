@@ -1,0 +1,3 @@
+EXTEND TERRITORY
+Building at the edge of your territory can help reach resources slightly out of range.
+Be careful though, since buildings further from your Civic Centre are more difficult to defend.

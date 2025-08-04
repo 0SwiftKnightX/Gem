@@ -1,0 +1,2 @@
+SELECT IDLE UNITS
+While holding the “Select only idle units” hotkey (by default i), you can select units that are not currently active.
