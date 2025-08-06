@@ -3,4 +3,4 @@ A mobile tower that shoots arrows at any enemy in sight.
 Garrison up to 20 infantry inside for protection.
 Garrison 10 units for optimum increased firepower.
 Countered by rams and cavalry swordsmen.
-Available to Han, Macedonians, Ptolemies, Seleucids.
+Available to the Han, Macedonians, Ptolemies, and Seleucids.
