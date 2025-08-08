@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_female_citizen">
+  <Identity>
+    <Civ>germ</Civ>
+    <SpecificName>German Woman</SpecificName>
+    <Icon>units/celt/support_female_citizen.png</Icon>
+    <SelectionGroupName>units/{civ}/support_female_citizen</SelectionGroupName>
+  </Identity>
+  <VisualActor>
+    <Actor>units/germans/support_citizen_female.xml</Actor>
+  </VisualActor>
+</Entity>
