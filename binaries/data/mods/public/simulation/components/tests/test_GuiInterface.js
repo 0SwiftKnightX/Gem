@@ -627,16 +627,16 @@ TS_ASSERT_UNEVAL_EQUALS(cmp.GetEntityState(-1, 10), {
 		"canDelete": true,
 		"controllable": true,
 	},
-	"position": { "x": 1, "y": 2, "z": 3 },
-	"hitpoints": 50,
 	"maxHitpoints": 60,
-	"needsRepair": false,
-	"needsHeal": true,
 	"builder": true,
-	"visibility": "visible",
-	"isBarterMarket": true,
 	"resourceTrickle": {
 		"interval": 1250,
 		"rates": { "food": 2, "wood": 3, "stone": 5, "metal": 9 }
-	}
+	},
+	"position": { "x": 1, "y": 2, "z": 3 },
+	"hitpoints": 50,
+	"needsRepair": false,
+	"needsHeal": true,
+	"visibility": "visible",
+	"isBarterMarket": true
 });

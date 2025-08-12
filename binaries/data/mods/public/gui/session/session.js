@@ -672,6 +672,7 @@ function onSimulationUpdate()
 	if (!GetSimState())
 		return;
 
+	Engine.GuiInterfaceCall("ClearCachedEntityStates");
 	GetMultipleEntityStates(g_Selection.toList());
 
 	for (const handler of g_SimulationUpdateHandlers)
