@@ -269,7 +269,10 @@ template<> void Script::ToJSVal<char[N]>(const ScriptRequest& rq,  JS::MutableHa
 	ToJSVal(rq, ret, static_cast<const char*>(val)); \
 }
 
+TOJSVAL_CHAR(1)
+TOJSVAL_CHAR(2)
 TOJSVAL_CHAR(3)
+TOJSVAL_CHAR(4)
 TOJSVAL_CHAR(5)
 TOJSVAL_CHAR(6)
 TOJSVAL_CHAR(7)
