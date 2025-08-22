@@ -1,3 +1,3 @@
 DIPLOMACY COLORS
-Enable diplomacy colors using the icon beside the minimap or use the 'Alt-X' keyboard combination.
-Allies will show as green, enemies as red and your own units will be colored blue.
+Enable diplomacy colors by clicking the icon beside the minimap or pressing Alt+X.
+Allies are shown in green, enemies in red, and your own units in blue.
