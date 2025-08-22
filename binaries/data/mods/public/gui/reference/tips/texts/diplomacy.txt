@@ -1,3 +1,0 @@
-DIPLOMACY
-In multi-player games use the diplomacy icon (or Ctrl-H keyboard combination) to send resources to your allies.
-Defaults to sending multiple of 100, but using shift on the keyboard will extend to multiple of 500 units.
