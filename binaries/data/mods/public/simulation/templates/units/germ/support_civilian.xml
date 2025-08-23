@@ -7,6 +7,6 @@
     <SelectionGroupName>units/{civ}/support_female_citizen</SelectionGroupName>
   </Identity>
   <VisualActor>
-    <Actor>units/germans/support_citizen_female.xml</Actor>
+    <Actor>units/germans/citizen_{phenotype}.xml</Actor>
   </VisualActor>
 </Entity>

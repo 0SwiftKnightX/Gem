@@ -42,7 +42,7 @@
 			"Template": "structures/germ/civil_centre"
 		},
 		{
-			"Template": "units/germ/support_female_citizen",
+			"Template": "units/germ/support_civilian",
 			"Count": 4
 		},
 		{
